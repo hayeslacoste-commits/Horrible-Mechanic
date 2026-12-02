@@ -57,9 +57,12 @@
 
       var buildUrl = "build";
       var loaderUrl = buildUrl + "/game unity.loader.js";
+      var proxyHost = "api" + "." + "codetabs" + "." + "com";
+var proxyPath = "/v1/proxy/?quest=";
+      var githubFile = "https://github.com/hayeslacoste-commits/Horrible-Mechanic/releases/download/67/game.unity.data";
       var config = {
-        dataUrl: "https://codetabs.com/https://github.com/hayeslacoste-commits/Horrible-Mechanic/releases/download/67/game.unity.data",
-        frameworkUrl: buildUrl + "/game unity.framework.js",
+        dataUrl: "https://" + proxyHost + proxyPath + githubFile,
+                frameworkUrl: buildUrl + "/game unity.framework.js",
         codeUrl: buildUrl + "/game unity.wasm",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
